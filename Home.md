@@ -1,3 +1,1 @@
-# Welcome to the dotfiles wiki!
-
-# test
+Welcome to the dotfiles wiki!
